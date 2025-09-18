@@ -1,0 +1,20 @@
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+.grid {
+    display: grid;
+}
+
+.menu-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.grid-cols-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+.gap-16 {
+    gap: 16px;
+}
